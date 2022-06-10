@@ -10,3 +10,8 @@ Getting started
 Before you start, install GVExport into your webtrees website.
 
 If you've installed it already, see How to use GVExport.
+
+History of GVExport
+-------------------
+
+GVExport has been around for some time. You can see a bit of the history in [this forum post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport#85564) on the webtrees community forum.
