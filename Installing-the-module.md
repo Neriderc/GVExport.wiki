@@ -3,7 +3,7 @@ Unzip the file, the GVExport folder into the modules_v4 directory of webtrees.
 
 In Webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
-You can then access GVExport from the Charts menu in webtrees.
+You can then access GVExport from the Charts menu in webtrees. Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
 
 For more specific instructions, read on.
 
@@ -34,6 +34,8 @@ In Webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneo
 
 You can then access GVExport from the Charts menu in webtrees.
 
+Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
+
 Install in docker-compose
 -------------------------
 
@@ -46,3 +48,4 @@ volumes:
 Then add the modules_v4 on your host and follow the above instructions. You'll need to refresh your container, i.e.:
 `docker-compose down && docker-compose up -d`
 
+Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
