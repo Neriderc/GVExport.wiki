@@ -8,6 +8,6 @@ Index
 -----
 - [About GVExport](https://github.com/Neriderc/GVExport/wiki/About-GVExport)
 - [Installing the module](https://github.com/Neriderc/GVExport/wiki/Installing-the-module)
-- Installation of GraphViz
+- [Installation of GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz)
 - How to use GVExport
 - Detailed information on each option
