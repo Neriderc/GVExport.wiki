@@ -7,7 +7,7 @@ It's a work in progress, so if you're after answers you may need to check back l
 Index
 -----
 - [About GVExport](https://github.com/Neriderc/GVExport/wiki/About-GVExport)
-- Installing the module
+- [Installing the module](https://github.com/Neriderc/GVExport/wiki/Installing-the-module)
 - Installation of GraphViz
 - How to use GVExport
 - Detailed information on each option
