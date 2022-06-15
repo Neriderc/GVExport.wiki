@@ -53,7 +53,7 @@ The number of generations of descendants to include. For example, if you chose y
 
 ### Mark not blood-related people with different color
 
-Where spouses are included and are not blood-related to anyone in the "Include anyone related to" field, if this option is selected they will highlighted in a much duller colour than the standard blue/pink for relatives.
+Where spouses are included and are not blood-related to anyone in the "Include anyone related to" field, if this option is selected they will be highlighted in a much duller colour than the standard blue/pink for relatives.
 
 ### Add URL to individuals and families
 
@@ -126,9 +126,23 @@ Whether to show the place of marriage in the output.
 
 ## Appearance
 
+This section lets you choose the output style.
+
 ### Graph direction
 
+There are two display options here:
+* Left to right - The default option, columns of generations are created with the older generations to the left and younger to the right.
+* Top to bottom - Rows of generations are created, with the older generations at the top and the younger at the bottom.
+
 ### Diagram type
+
+The options here are:
+* Simple
+** A box per person, coloured blue or pink based on sex.
+* Decorated
+** A more refined box, which also allows photos to be included.
+* Combined
+** Each couple is one box instead of one per person. Also allows photos.
 
 ### Add photos
 
