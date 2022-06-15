@@ -137,25 +137,36 @@ There are two display options here:
 ### Diagram type
 
 The options here are:
-* Simple
-** A box per person, coloured blue or pink based on sex.
-* Decorated
-** A more refined box, which also allows photos to be included.
-* Combined
-** Each couple is one box instead of one per person. Also allows photos.
+* Simple - A box per person, coloured blue or pink based on sex. No photos allowed.
+* Decorated - A more refined box, which also allows photos to be included.
+* Combined - Each couple is one box instead of one per person. Also allows photos.
 
 ### Add photos
 
+Whether to display the photo from the individual's page in the tree. This is only supported for Decorated and Combined diagram types.
+
 ## Output settings
+
+This section lets you choose options for the output.
 
 ### Output file type
 
+The output type you want. This is ignored when rendering in the browser, it is only used when rendering on the server. Types other than DOT require GraphViz to be [installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz).
+
 ### Generate a file for download
 
+If selected, the output file will be downloaded. Otherwise, it will be opened in the browser.
+
 ### Number of iterations
+
+This relates to GraphViz's attemps to minimise the number of crossings on the graph. See [the GraphViz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information.
 
 ### DPI
 
 ### Space between generations
 
+How close you want generations on the output. For example, for left to right output, smaller numbers will bring the columns of individuals closer together, while larger numbers would push them further apart.
+
 ### Space between individuals on the same level
+
+How close you want the individuals of the same generation on the output. For example, for left to right output, smaller numbers will mean less space vertically between the boxes, while larger numbers would push them further apart.
