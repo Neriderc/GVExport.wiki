@@ -163,6 +163,8 @@ This relates to GraphViz's attemps to minimise the number of crossings on the gr
 
 ### DPI
 
+For output such as JPG and PNG, this setting will product higher quality output when it is larger, but will also increase the file size. Smaller values will produce smaller files, but the quality will be worse and if the value is too low you may not be able to read text.
+
 ### Space between generations
 
 How close you want generations on the output. For example, for left to right output, smaller numbers will bring the columns of individuals closer together, while larger numbers would push them further apart.
