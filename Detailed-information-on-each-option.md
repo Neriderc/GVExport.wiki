@@ -4,59 +4,125 @@ This page lists detailed information on the options available in GVExport.
 
 ## Diagram Preferences
 
+This section lets you choose what information you would like displayed in the output.
+
 ### Include anyone related to
+
+This is our starting point. Choose a person to base the diagram around. You might choose yourself.
+
+Once you've chosen someone, click the arrow at the end of the below box in order to add the PID to the list. You can then choose more people to add as starting points (optional).
+
+Anyone in the person selection box and anyone in the PID list will be included when the diagram is created, however, only information in the PID list will be remembered the next time you load the page (and only after running the preview or download).
 
 ### Stop processing on
 
+If the module reaches this person, don't grow the tree from here. For example, if you chose yourself as the starting point, you might want to include all of your blood relatives except your mother's side of the family. Add your mother as a person to "Stop processing on". The tree will still include your mother, but it won't include her parents, siblings, etc.
+
 ### Include ancestors
 
+Tick this option to include ancestors of your starting person(s) and anyone in the tree.
+
 #### Max levels
+
+The number of generations of ancestors to include. For example, if you chose yourself as your starting person, you may want the diagram to include relatives back to your great grandparents. In this case, you would type 3 in this box, to include your parents' generation, your grandparents' generation, and your great grandparents' generation.
 
 ### Include
 
+This section lets you decide what type of relatives to include when generating the diagram.
+
 #### Siblings
+
+Include brothers and sisters of anyone in the tree.
 
 #### Cousins
 
+Include cousins when generating the tree.
+
 #### Spouses
+
+Include the husbands, wives, and partners of those in the tree even if they aren't blood-relatives. There is another option "Mark not blood-related people with different color" that allows these people to be marked in a different colour.
 
 ### Include descendants
 
+Whether to include children, grandchildren, etc of people listed in the tree.
+
 #### Max levels
+
+
+The number of generations of descendants to include. For example, if you chose yourself as your starting person, you may want the diagram to include descendants down to your great grandchildren. In this case, you would type 3 in this box, to include your children and others of their generation, your grandchildren, and your great grandchildren's generation.
 
 ### Mark not blood-related people with different color
 
+Where spouses are included and are not blood-related to anyone in the "Include anyone related to" field, if this option is selected they will highlighted in a much duller colour than the standard blue/pink for relatives.
+
 ### Add URL to individuals and families
+
+For SVG (and by extension PDF) output, links can be included. This way you can click on the person in the diagram to be taken to their webtrees page.
 
 ### Use abbreviated placenames
 
+When selected, place names (for place of birth, place of marriage, place of death) will be shortened to only include the first and last section. For example:
+`London, England, United Kingdom`
+
+Would be shortened to:
+`London, United Kingdom`
+
+
 ### Show Individual PID
+
+Whether to include the webtrees Person ID in the output.
 
 ### Show Birth Date
 
+Whether to include the birth date in the output.
+
 #### Year
 
+Just show the year of birth.
+
 #### Full date
+
+Show the full date of birth.
 
 ### Show Birth Place
 
+Whether to show the place of birth in the output.
+
 ### Show Death Date
+
+Whether to show the death date in the output.
 
 #### Year
 
+Just show the year of death.
+
 #### Full date
+
+Show the full date of death.
 
 ### Show Death Place
 
+Whether to show the place of death in the output.
+
 ### Show Family ID
+
+Whether to include the webtrees Family ID in the output.
 
 ### Show Marriage Date
 
+Whether to show the date of marriage in the output.
+
 #### Year
 
+Just show the year of marriage.
+
 #### Full date
+
+Show the full date of marriage.
  
 ### Show Marriage Place
+
+Whether to show the place of marriage in the output.
 
 ## Appearance
 
