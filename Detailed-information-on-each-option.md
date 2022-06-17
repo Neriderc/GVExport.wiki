@@ -85,9 +85,9 @@ Would be shortened to:
 
 #### City and 3 Letter ISO Country Code
 
-The first and last section of the place name is used, using commas to split the sections. The country is then converted to the ISO3166-1-Alpha-3 country code. The CLDR display name is used for matching. The data comes from https://www.datahub.io/core/country-codes
+The first and last section of the place name is used, using commas to split the sections. The country is then converted to the ISO3166-1-Alpha-3 country code. The CLDR display name is used for matching. The data comes from https://www.datahub.io/core/country-codes but has been modified as for example the original CLDR name for the United Kingdom is "UK", and the original CLDR name for the United States is "US". Matching against these countries for the purposes of abbreviation is therefore pointless. So changes have been made to make this work better.
 
-For example:
+As an example:
 `Calgary, Alberta, Canada`
 
 Would be shortened to:
