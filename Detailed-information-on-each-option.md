@@ -1,5 +1,7 @@
 This page lists detailed information on the options available in GVExport.
 
+NOTE: This wiki may (or may not) reflect recent changes. Some functionality described might not yet be released, and some new functionality might not yet be described here.
+
 ## Diagram Preferences
 
 This section lets you choose what information you would like displayed in the output.
