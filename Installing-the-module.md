@@ -30,6 +30,27 @@ Tidy up by deleting the compressed file:
 
 `rm v2.1.3.tar.gz`
 
+It may have been enabled by default, but if not, in webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
+
+You can then access GVExport from the Charts menu in webtrees.
+
+Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
+
+Install from master branch through command line
+-----------------------------------------------
+
+You might want to test out upcoming features, or you might need bug fixes that haven't made it to a release yet. Either way, we recommend you don't use the master branch in production environments as they may not have been fully tested. However, we *do* recommend you test new releases before installing in production, as they may not have been fully tested :)
+
+To install from the master branch:
+
+Go to your webtrees directory in the terminal, e.g. `/var/www/webtrees`
+
+Go into the modules_v4 directory, creating it if it doesn't exist.
+
+Then clone the repository:
+
+git clone https://github.com/Neriderc/GVExport.git
+
 In Webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
 You can then access GVExport from the Charts menu in webtrees.
