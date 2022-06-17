@@ -57,14 +57,41 @@ Where spouses are included and are not blood-related to anyone in the "Include a
 
 For SVG (and by extension PDF) output, links can be included. This way you can click on the person in the diagram to be taken to their webtrees page.
 
-### Use abbreviated placenames
+### Abbreviated place names
 
-When selected, place names (for place of birth, place of marriage, place of death) will be shortened to only include the first and last section. For example:
+There are several options to shorten place names (for place of birth, place of marriage, place of death) .
+
+#### Full place name
+
+The place name is printed in full.
+
+#### City and Country
+
+The first and last section of the place name is used, using commas to split the sections. For example:
 `London, England, United Kingdom`
 
 Would be shortened to:
 `London, United Kingdom`
 
+#### City and 2 Letter ISO Country Code
+
+The first and last section of the place name is used, using commas to split the sections. The country is then converted to the ISO3166-1-Alpha-2 country code. The CLDR display name is used for matching. The data comes from https://www.datahub.io/core/country-codes
+
+For example:
+`Calgary, Alberta, Canada`
+
+Would be shortened to:
+`Calgary, CA`
+
+#### City and 3 Letter ISO Country Code
+
+The first and last section of the place name is used, using commas to split the sections. The country is then converted to the ISO3166-1-Alpha-3 country code. The CLDR display name is used for matching. The data comes from https://www.datahub.io/core/country-codes
+
+For example:
+`Calgary, Alberta, Canada`
+
+Would be shortened to:
+`Calgary, CAN`
 
 ### Show Individual PID
 
@@ -135,25 +162,13 @@ There are two display options here:
 ### Diagram type
 
 The options here are:
-* Simple - A box per person, coloured blue or pink based on sex. No photos allowed.
+* Simple - A box per person, coloured based on sex. No photos allowed.
 * Decorated - A more refined box, which also allows photos to be included.
 * Combined - Each couple is one box instead of one per person. Also allows photos.
 
 ### Add photos
 
 Whether to display the photo from the individual's page in the tree. This is only supported for Decorated and Combined diagram types.
-
-## Output settings
-
-This section lets you choose options for the output.
-
-### Output file type
-
-The output type you want. This is ignored when rendering in the browser, it is only used when rendering on the server. Types other than DOT require GraphViz to be [installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz).
-
-### Generate a file for download
-
-If selected, the output file will be downloaded. Otherwise, it will be opened in the browser.
 
 ### Number of iterations
 
@@ -163,10 +178,22 @@ This relates to GraphViz's attemps to minimise the number of crossings on the gr
 
 For output such as JPG and PNG, this setting will product higher quality output when it is larger, but will also increase the file size. Smaller values will produce smaller files, but the quality will be worse and if the value is too low you may not be able to read text.
 
-### Space between generations
+### Space
+
+These options affect the distance between nodes on the diagram.
+
+#### Between generations
 
 How close you want generations on the output. For example, for left to right output, smaller numbers will bring the columns of individuals closer together, while larger numbers would push them further apart.
 
-### Space between individuals on the same level
+### Between individuals on the same level
 
 How close you want the individuals of the same generation on the output. For example, for left to right output, smaller numbers will mean less space vertically between the boxes, while larger numbers would push them further apart.
+
+## Output settings
+
+This lets you choose the output file. Previously there were more options, but with the addition of the browser preview it made sense to move them to the appearance section.
+
+### Output file type
+
+The output type you want. This is ignored when rendering in the browser, it is only used when rendering on the server. Types other than DOT require GraphViz to be [installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz).
