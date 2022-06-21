@@ -2,9 +2,9 @@ This page lists detailed information on the options available in GVExport.
 
 NOTE: This wiki may (or may not) reflect recent changes. Some functionality described might not yet be released, and some new functionality might not yet be described here.
 
-## Diagram Preferences
+## People to be included
 
-This section lets you choose what information you would like displayed in the output.
+This section lets you choose what information you would like displayed in the output. Note that if you have anything in the webtrees clippings cart, these will be used for the diagram and the items in this section will not be available.
 
 ### Include anyone related to
 
