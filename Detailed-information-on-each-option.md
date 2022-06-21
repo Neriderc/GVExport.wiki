@@ -55,6 +55,27 @@ The number of generations of descendants to include. For example, if you chose y
 
 Where spouses are included and are not blood-related to anyone in the "Include anyone related to" field, if this option is selected they will be highlighted in a much duller colour than the standard blue/pink for relatives.
 
+## Appearance
+
+This section lets you choose the output style.
+
+### Graph direction
+
+There are two display options here:
+* Left to right - The default option, columns of generations are created with the older generations to the left and younger to the right.
+* Top to bottom - Rows of generations are created, with the older generations at the top and the younger at the bottom.
+
+### Diagram type
+
+The options here are:
+* Simple - A box per person, coloured based on sex. No photos allowed.
+* Decorated - A more refined box, which also allows photos to be included.
+* Combined - Each couple is one box instead of one per person. Also allows photos.
+
+### Add photos
+
+Whether to display the photo from the individual's page in the tree. This is only supported for Decorated and Combined diagram types.
+
 ### Add URL to individuals and families
 
 For SVG (and by extension PDF) output, links can be included. This way you can click on the person in the diagram to be taken to their webtrees page.
@@ -95,7 +116,7 @@ As an example:
 Would be shortened to:
 `Calgary, CAN`
 
-### Show Individual PID
+### Show Individual ID
 
 Whether to include the webtrees Person ID in the output.
 
@@ -150,27 +171,6 @@ Show the full date of marriage.
 ### Show Marriage Place
 
 Whether to show the place of marriage in the output.
-
-## Appearance
-
-This section lets you choose the output style.
-
-### Graph direction
-
-There are two display options here:
-* Left to right - The default option, columns of generations are created with the older generations to the left and younger to the right.
-* Top to bottom - Rows of generations are created, with the older generations at the top and the younger at the bottom.
-
-### Diagram type
-
-The options here are:
-* Simple - A box per person, coloured based on sex. No photos allowed.
-* Decorated - A more refined box, which also allows photos to be included.
-* Combined - Each couple is one box instead of one per person. Also allows photos.
-
-### Add photos
-
-Whether to display the photo from the individual's page in the tree. This is only supported for Decorated and Combined diagram types.
 
 ### Number of iterations
 
