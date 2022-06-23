@@ -30,7 +30,11 @@ Tidy up by deleting the compressed file:
 
 `rm v2.1.3.tar.gz`
 
-It may have been enabled by default, but if not, in webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
+And rename the output folder, e.g.:
+
+`mv GVExport-2.1.3 GVExport`
+
+The module may have been enabled by default, but if not, in webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
 You can then access GVExport from the Charts menu in webtrees.
 
