@@ -64,7 +64,7 @@ Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Ins
 Install in docker-compose
 -------------------------
 
-If you've used docker-compose to install webtrees (such as through [this unofficial image](https://hub.docker.com/r/nathanvaughn/webtrees), as webtrees doesn't provide an official one), the easiest way is to map a bind mount in your docker-compose file within the volumes section, e.g.:
+If you've used docker-compose to install webtrees (such as through [this unofficial image](https://hub.docker.com/r/nathanvaughn/webtrees), https://github.com/H2CK/webtrees, as webtrees doesn't provide an official one), the easiest way is to map a bind mount in your docker-compose file within the volumes section, e.g.:
 ````
 volumes:
       - ./modules_v4:/var/www/webtrees/modules_v4
