@@ -9,6 +9,8 @@ For more specific instructions, read on.
 
 If you haven't installed webtrees yet, see the [official install instructions](https://webtrees.net/install/).
 
+If it's not working, see [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting).
+
 Standard install through command line
 ----------------
 
