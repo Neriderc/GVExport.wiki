@@ -4,3 +4,4 @@
 ### [Installation of GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz)
 ### [How to use GVExport](https://github.com/Neriderc/GVExport/wiki/How-to-use-GVExport)
 ### [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option)
+### [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting)
