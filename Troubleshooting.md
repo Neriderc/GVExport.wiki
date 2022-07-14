@@ -28,3 +28,5 @@ and
 
 To set:
 `memory_limit = 512M`
+
+You could also try not including photos.
