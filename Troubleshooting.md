@@ -33,7 +33,6 @@ You could also try not including photos.
 
 # Words outside box in browser render
 
-On some operating systems, the words can overrun the boxes. See issue #37 for a picture of this and for more discussion on the issue. 
+On some operating systems, the words can overrun the boxes. See [issue #37](https://github.com/Neriderc/GVExport/issues/37) for a picture of this and for more discussion on the issue. 
 
-This seems to be related to the default fonts used. All Linux operating systems tested displayed this issue, but it could not be reliably reproduced on Windows. To resolve on Windows, you can change the default font in the "config.php" file. Change the line `$GVE_CONFIG["default_fontname"] = "Sans";` to another font. "Arial" and "Times New Roman" are known to work. To change the font to "Arial", change that line to:
-`$GVE_CONFIG["default_fontname"] = "Arial";` 
+This seems to be related to the default fonts used. All Linux operating systems tested displayed this issue, but it could not be reliably reproduced on Windows. To resolve on Windows, you can change the default font in the "config.php" file. Change the line `$GVE_CONFIG["default_fontname"] = "Sans";` to another font. "Arial" and "Times New Roman" are known to work. To change the font to "Arial", change that line to `$GVE_CONFIG["default_fontname"] = "Arial";` 
