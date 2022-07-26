@@ -204,7 +204,7 @@ The output type you want. This is ignored when rendering in the browser, it is o
 
 ### Update
 
-This button updates the diagram in the browser. Note that you can click the X to close the side panel if it is in the way.
+This button displays or updates the diagram in the browser. Note that you can click the X to close the side panel if it is in the way.
 
 With the diagram in the browser, you can click and drag to move around, and scroll to zoom in and out.
 
