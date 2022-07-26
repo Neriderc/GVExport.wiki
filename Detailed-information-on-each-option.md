@@ -12,7 +12,7 @@ This is our starting point. Choose a person to base the diagram around. You migh
 
 Once you've chosen someone, click the arrow at the end of the below box in order to add the PID to the list. You can then choose more people to add as starting points (optional).
 
-Anyone in the person selection box and anyone in the PID list will be included when the diagram is created, however, only information in the PID list will be remembered the next time you load the page (and only after running the preview or download).
+Anyone in the person selection box and anyone in the PID list will be included when the diagram is created, however, only information in the PID list will be remembered the next time you load the page (and only after running the update or download).
 
 ### Stop processing on
 
@@ -34,9 +34,9 @@ This section lets you decide what type of relatives to include when generating t
 
 Include brothers and sisters of anyone in the tree.
 
-#### Cousins
+#### All relations
 
-Include cousins when generating the tree.
+Include cousins, nieces, nephews, and their descendants when generating the tree. Requires "Siblings" to be selected.
 
 #### Spouses
 
@@ -199,3 +199,19 @@ This lets you choose the output file. Previously there were more options, but wi
 ### Output file type
 
 The output type you want. This is ignored when rendering in the browser, it is only used when rendering on the server. Types other than DOT require GraphViz to be [installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz).
+
+## Submission buttons
+
+### Update
+
+This button updates the diagram in the browser. Note that you can click the X to close the side panel if it is in the way.
+
+With the diagram in the browser, you can click and drag to move around, and scroll to zoom in and out.
+
+### Download
+
+This button will download a file in the format chosen in the "Output file type" setting. If you have GraphViz installed on the server, many options are available. If GraphViz is not installed, only DOT is available. If you don't have access to install GraphViz on your server, see [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222) that describes using the DOT file along with some Windows software to create output files.
+
+### Reset
+
+Clicking this with change all settings to their defaults and reload the page.
