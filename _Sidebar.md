@@ -17,4 +17,12 @@
 
 ***
 
-## [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting)
+## Troubleshooting
+
+* ### [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting)
+
+***
+
+## Development
+
+* ### [Test data](https://github.com/Neriderc/GVExport/wiki/Test-data)
