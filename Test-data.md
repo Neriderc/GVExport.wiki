@@ -1,4 +1,4 @@
-This page contains test scenarios for developers and those testing new versions. The idea is to have a GEDCOM that can be used for testing all different scenarios. As we need new scenario testing for GVExport, the scenarios should be added here, and the GEDCOM should be updated if current records don't provide the required scenario.
+This page contains test scenarios for developers and those testing new versions. The idea is to have a GEDCOM that can be used for testing all different scenarios. As we need new scenarios for testing GVExport, the scenarios should be added here, and the GEDCOM should be updated if current records don't provide the required scenario.
 
 This page is still in development, but the end result should have:
 - A table of scenarios and details of the records that fulfill the scenario.
