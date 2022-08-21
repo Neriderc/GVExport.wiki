@@ -4,5 +4,6 @@ Before a release, we should check the following things:
 
 - Browser update works after a reset of settings
 - All diagram types (Simple, Decorated, Combined) generate output without errors
+- Downloads work with GraphViz and without
 - Photos are displayed in diagram if enabled
 - Translations are working
