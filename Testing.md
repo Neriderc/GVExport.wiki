@@ -7,3 +7,5 @@ Before a release, we should check the following things:
 - Downloads work with GraphViz and without
 - Photos are displayed in diagram if enabled
 - Translations are working
+- Check latest-version.txt has been updated
+- Update changelog.txt
