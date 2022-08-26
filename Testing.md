@@ -9,3 +9,4 @@ Before a release, we should check the following things:
 - Translations are working
 - Check latest-version.txt has been updated
 - Update changelog.txt
+- Check wiki is up to date
