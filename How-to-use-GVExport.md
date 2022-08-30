@@ -23,6 +23,6 @@ Once you're happy with the output, click "Download" to generate the JPG file.
 
 That's it! You've generated your first GVExport family tree. 
 
-For more detail on specific options, see [Details information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option).
+For more detail on specific options, see [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option).
 
 If you have ideas for features, [open an Issue](https://github.com/Neriderc/GVExport/issues).
