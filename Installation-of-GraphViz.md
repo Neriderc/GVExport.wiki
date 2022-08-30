@@ -1,6 +1,10 @@
 The module uses [GraphViz](http://www.graphviz.org/) to generate the tree, which is a general purpose graphing tool. If GraphViz is installed on the server the module can use it to generate image files directly. From version 2.1.9, exporting your diagram to SVG, PNG, and JPEG are now supported without needing to have GraphViz installed.
 
-However, you may still want to install GraphViz on the server. This has two advantages. One is that you can generate more file types, and the other is that you can generate on the server instead of the browser. This may be handy when the server is faster, or where you're using a browser that doesn't support the modern browser features needed to generate the output.
+However, you may still want to install GraphViz on the server. This has a few advantages. 
+
+- You can generate more file types, for example PDF
+- You can generate on the server instead of the browser. This may be handy when the server is faster, or where you're using a browser that doesn't support the modern browser features needed to generate the output.
+- You can generate much larger trees. Generally you should be able to generate trees of 1,000 or more individuals, but if you want a really big tree you may hit a memory limit error. Installing GraphViz on the server can help with this error.
 
 Install GraphViz
 ----------------
