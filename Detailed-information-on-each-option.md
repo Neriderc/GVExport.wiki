@@ -4,7 +4,7 @@ NOTE: This wiki may (or may not) reflect recent changes. Some functionality desc
 
 ## People to be included
 
-This section lets you choose what information you would like displayed in the output. Note that if you have anything in the webtrees clippings cart, these will be used for the diagram and the items in this section will not be available.
+This section lets you choose what information you would like displayed in the output. Note that if you have anything in the webtrees clippings cart, you will be given the option to use these instead of the options in this section.
 
 ### Include anyone related to
 
@@ -14,9 +14,7 @@ Once you've chosen someone, click the arrow at the end of the below box in order
 
 Anyone in the person selection box and anyone in the PID list will be included when the diagram is created, however, only information in the PID list will be remembered the next time you load the page (and only after running the update or download).
 
-### Stop processing on
-
-If the module reaches this person, don't grow the tree from here. For example, if you chose yourself as the starting point, you might want to include all of your blood relatives except your mother's side of the family. Add your mother as a person to "Stop processing on". The tree will still include your mother, but it won't include her parents, siblings, etc.
+When you next come to the page, the default individual or the last individual you were looking at in webtrees will be loaded to the selection box as a default action of webtrees, so be sure to double check you are only including individuals you are looking for.
 
 ### Include ancestors
 
@@ -42,18 +40,33 @@ Include cousins, nieces, nephews, and their descendants when generating the tree
 
 Include the husbands, wives, and partners of those in the tree even if they aren't blood-relatives. There is another option "Mark not blood-related people with different color" that allows these people to be marked in a different colour.
 
+#### Anyone
+
+Follow all links regardless of whether the person is related. In practice, this generally means that the family of non-relatives (i.e. spouses) are included in the tree.
+
+Use this option to include all records of the selected generations. Note that only records with a link are included, so you may need to include more ancestor generations to get all your records to show.
+
 ### Include descendants
 
 Whether to include children, grandchildren, etc of people listed in the tree.
 
 #### Max levels
 
-
 The number of generations of descendants to include. For example, if you chose yourself as your starting person, you may want the diagram to include descendants down to your great grandchildren. In this case, you would type 3 in this box, to include your children and others of their generation, your grandchildren, and your great grandchildren's generation.
 
-### Mark not blood-related people with different color
+### Advanced settings
+
+This section has some additional settings, and can be accessed by selecting the option to "Toggle advanced settings".
+
+#### Stop processing on
+
+If the module reaches this person, don't grow the tree from here. For example, if you chose yourself as the starting point, you might want to include all of your blood relatives except your mother's side of the family. Add your mother as a person to "Stop processing on". The tree will still include your mother, but it won't include her parents, siblings, etc.
+
+#### Mark not blood-related people with different color
 
 Where spouses are included and are not blood-related to anyone in the "Include anyone related to" field, if this option is selected they will be highlighted in a much duller colour than the standard blue/pink for relatives.
+
+Note that when this option is selected, and non-relatives are found in the selected records, then a full tree scan is performed to identify if an individual is related by a more distant link. Disabling this option can speed up the generation of the diagram on larger trees.
 
 ## Appearance
 
@@ -116,79 +129,83 @@ As an example:
 Would be shortened to:
 `Calgary, CAN`
 
-### Show Individual ID
+### Advanced settings
+
+This section has some additional settings, and can be accessed by selecting the option to "Toggle advanced settings".
+
+#### Show Individual ID
 
 Whether to include the webtrees Person ID in the output.
 
-### Show Birth Date
+#### Show Birth Date
 
 Whether to include the birth date in the output.
 
-#### Year
+##### Year
 
 Just show the year of birth.
 
-#### Full date
+##### Full date
 
 Show the full date of birth.
 
-### Show Birth Place
+#### Show Birth Place
 
 Whether to show the place of birth in the output.
 
-### Show Death Date
+#### Show Death Date
 
 Whether to show the death date in the output.
 
-#### Year
+##### Year
 
 Just show the year of death.
 
-#### Full date
+##### Full date
 
 Show the full date of death.
 
-### Show Death Place
+#### Show Death Place
 
 Whether to show the place of death in the output.
 
-### Show Family ID
+#### Show Family ID
 
 Whether to include the webtrees Family ID in the output.
 
-### Show Marriage Date
+#### Show Marriage Date
 
 Whether to show the date of marriage in the output.
 
-#### Year
+##### Year
 
 Just show the year of marriage.
 
-#### Full date
+##### Full date
 
 Show the full date of marriage.
  
-### Show Marriage Place
+#### Show Marriage Place
 
 Whether to show the place of marriage in the output.
 
-### Number of iterations
+#### Number of iterations
 
 This relates to GraphViz's attemps to minimise the number of crossings on the graph. See [the GraphViz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information.
 
-### DPI
+#### DPI
 
 For output such as JPG and PNG, this setting will product higher quality output when it is larger, but will also increase the file size. Smaller values will produce smaller files, but the quality will be worse and if the value is too low you may not be able to read text.
 
-### Space
+#### Space
 
 These options affect the distance between nodes on the diagram.
 
-#### Between generations
+##### Between generations
 
 How close you want generations on the output. For example, for left to right output, smaller numbers will bring the columns of individuals closer together, while larger numbers would push them further apart.
 
-### Between individuals on the same level
+#### Between individuals on the same level
 
 How close you want the individuals of the same generation on the output. For example, for left to right output, smaller numbers will mean less space vertically between the boxes, while larger numbers would push them further apart.
 
@@ -210,7 +227,9 @@ With the diagram in the browser, you can click and drag to move around, and scro
 
 ### Download
 
-This button will download a file in the format chosen in the "Output file type" setting. If you have GraphViz installed on the server, many options are available. If GraphViz is not installed, only DOT is available. If you don't have access to install GraphViz on your server, see [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222) that describes using the DOT file along with some Windows software to create output files.
+This button will download a file in the format chosen in the "Output file type" setting. If you have [GraphViz installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz), many options are available. If GraphViz is not installed, version 2.1.9 and later allow you to download SVG, PNG, and JPEG in addition to the GraphViz DOT format. 
+
+If you don't have access to install GraphViz on your server, see [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222) that describes using the DOT file along with some Windows software to create output files.
 
 ### Reset
 
