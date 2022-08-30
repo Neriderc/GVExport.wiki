@@ -14,3 +14,8 @@ If you're using Docker, you could update the Dockerfile apt-install process to i
 However, note that while this command installs graphviz in the container, if you rebuild your container it will be lost and you'll have to do it again.
 
 Note that the Cairo backend is required for SVG output. Typically this doesn't require further installation.
+
+Get started
+-----------
+
+Now you're set up, see [How to use GVExport](https://github.com/Neriderc/GVExport/wiki/How-to-use-GVExport).
