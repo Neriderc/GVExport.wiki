@@ -1,9 +1,9 @@
 To install GVExport, go to the [Releases page](https://github.com/Neriderc/GVExport/releases) and download the latest release. 
-Unzip the file, the GVExport folder into the modules_v4 directory of webtrees.
+Unzip the file, copy the GVExport folder into the modules_v4 directory of webtrees, and rename to remove the version number from the end (webtrees ignores modules with a dot in the folder name).
 
-In Webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
+Modules are generally automatically enabled, but if not, in Webtrees go to My Pages -> Control Panel, in the Modules section go to Genealogy -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
-You can then access GVExport from the Charts menu in webtrees. Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
+You can then access GVExport from the Charts menu in webtrees. Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
 
 For more specific instructions, read on.
 
@@ -40,12 +40,12 @@ The module may have been enabled by default, but if not, in webtrees, go to My P
 
 You can then access GVExport from the Charts menu in webtrees.
 
-Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
+Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
 
 Install from master branch through command line
 -----------------------------------------------
 
-You might want to test out upcoming features, or you might need bug fixes that haven't made it to a release yet. Either way, we recommend you don't use the master branch in production environments as they may not have been fully tested. However, we *do* recommend you test new releases before installing in production, as they may not have been fully tested :)
+You might want to test out upcoming features, or you might need bug fixes that haven't made it to a release yet. Either way, we recommend you don't use the master branch in production environments unless you need a fix that hasn't yet made it into a release.
 
 To install from the master branch:
 
@@ -57,11 +57,11 @@ Then clone the repository:
 
 git clone https://github.com/Neriderc/GVExport.git
 
-In Webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
+The module may have been enabled by default, but if not, in webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
 You can then access GVExport from the Charts menu in webtrees.
 
-Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
+Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
 
 Install in docker-compose
 -------------------------
@@ -75,4 +75,4 @@ volumes:
 Then add the modules_v4 on your host and follow the above instructions. You'll need to refresh your container, i.e.:
 `docker-compose down && docker-compose up -d`
 
-Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable JPG, PNG, PDF, etc output.
+Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
