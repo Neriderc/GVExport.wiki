@@ -40,7 +40,7 @@ This seems to be related to the default fonts used. All Linux operating systems 
 # Your browser does not support exporting images this large
 
 If you get this error message while exporting an image from GVExport, this is because the "canvas" that is used in the browser has a maximum size. If the size of the image is larger than this, it will fail. There are some things to try.
-- Export as SVG - this does not require using the browser canvas, though support for showing SVG images can be poor. Modern browsers can show SVG well so this can still be a viable format.
+- Export as SVG - this does not require using the browser canvas, though support for showing SVG images can be poor outside of browsers and dedicated software. Modern browsers can show SVG well so this can still be a viable format.
 - Reduce the DPI - this is the resolution of the image. By reducing the DPI the image size is reduced, but reducing too far can make it difficult to read text and photos can be blurry.
 - Reduce the number of records - If you family tree is particularly big, try reducing the number of generations included. In particular, the "anyone" option can cause a large number of non-relatives to be included, so disabling this may help.
 - Install GraphViz on the server - if your server supports it and you have access to install software, [installing GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) means the image can be generated on the server, getting around the browser limitation.
