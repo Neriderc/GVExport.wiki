@@ -1,6 +1,6 @@
-The ouptut format of the module is known as DOT and is used by [GraphViz](http://www.graphviz.org/) which is a general pupose graphing tool. If GraphViz is installed on the server the module can use it to generate image files directly, otherwise, only DOT files can be generated, although the browser output will still work.
+The module uses [GraphViz](http://www.graphviz.org/) to generate the tree, which is a general purpose graphing tool. If GraphViz is installed on the server the module can use it to generate image files directly. From version 2.1.9, exporting your diagram to SVG, PNG, and JPEG are now supported without needing to have GraphViz installed.
 
-If you don't have access to install software on your server, see [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222) that describes using the DOT file along with some Windows software.
+However, you may still want to install GraphViz on the server. This has two advantages. One is that you can generate more file types, and the other is that you can generate on the server instead of the browser. This may be handy when the server is faster, or where you're using a browser that doesn't support the modern browser features needed to generate the output.
 
 Install GraphViz
 ----------------
