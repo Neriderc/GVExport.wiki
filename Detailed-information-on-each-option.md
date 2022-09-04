@@ -72,7 +72,7 @@ Note that when this option is selected, and non-relatives are found in the selec
 
 This option is only available when the previous option is selected. When the option to display non-relatives in a different colour is selected, normally a scan is performed starting from the starting individuals and branching to all relatives regardless of display settings. This ensures that if a person is related via a link not displayed, they will still show as related.
 
-Disabling this option can greatly speed up the generation of the diagram on larger trees, but may reduce accuracy of the colouring of non-relatives.
+Enabling this option can greatly speed up the generation of the diagram on larger trees, but may reduce accuracy of the colouring of non-relatives.
 
 ## Appearance
 
