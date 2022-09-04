@@ -44,7 +44,7 @@ Include the husbands, wives, and partners of those in the tree even if they aren
 
 Follow all links regardless of whether the person is related. In practice, this generally means that the family of non-relatives (i.e. spouses) are included in the tree.
 
-Use this option to include all records of the selected generations. Note that only records with a link are included, so you may need to include more ancestor generations to get all your records to show.
+Use this option to include all records of the selected generations. Note that only records with a link are included, so you may need to include more ancestor generations (or more starting individuals) to get all your records to show.
 
 ### Include descendants
 
@@ -66,7 +66,13 @@ If the module reaches this person, don't grow the tree from here. For example, i
 
 Where spouses are included and are not blood-related to anyone in the "Include anyone related to" field, if this option is selected they will be highlighted in a much duller colour than the standard blue/pink for relatives.
 
-Note that when this option is selected, and non-relatives are found in the selected records, then a full tree scan is performed to identify if an individual is related by a more distant link. Disabling this option can speed up the generation of the diagram on larger trees.
+Note that when this option is selected, and non-relatives are found in the selected records, then a full tree scan is performed to identify if an individual is related by a more distant link (see next option).
+
+#### Ignore unseen links to speed up relative check
+
+This option is only available when the previous option is selected. When the option to display non-relatives in a different colour is selected, normally a scan is performed starting from the starting individuals and branching to all relatives regardless of display settings. This ensures that if a person is related via a link not displayed, they will still show as related.
+
+Disabling this option can greatly speed up the generation of the diagram on larger trees, but may reduce accuracy of the colouring of non-relatives.
 
 ## Appearance
 
