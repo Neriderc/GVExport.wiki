@@ -215,6 +215,36 @@ How close you want generations on the output. For example, for left to right out
 
 How close you want the individuals of the same generation on the output. For example, for left to right output, smaller numbers will mean less space vertically between the boxes, while larger numbers would push them further apart.
 
+#### Font
+This section lets you configure the typeface and colour of text.
+
+##### Typeface
+This list lets you pick from a number of known [websafe](https://www.w3schools.com/cssref/css_websafe_fonts.asp) font typefaces. They must be installed on the system or a fallback typeface will be used. These options are known to be installed on almost all systems and that is why they have been chosen.
+
+##### Font colour for names
+This changes the colour of the font for names. In the simple mode, this sets the font for all text in an individual record's box. Note that the colour picker is provided by your browser, and is handled differently depending on which browser you are using.
+
+##### Font colour for details
+This changes the colour of the font of all text except for names, for example, the date and place of marriage, and the date and place of birth and death. In the simple mode, this sets the font for the details in the family record (marriage date and place) as the same font is used for the whole individual record (the font colour for names). Note that the colour picker is provided by your browser, and is handled differently depending on which browser you are using.
+
+#### Relationship arrows
+
+This section lets you customise the arrows that link records together.
+
+##### Arrow colour
+
+This is the main colour for arrows. This is used for all arrows if the next option is disabled, otherwise it is used for arrows from a spouse to the family record.
+
+##### Show blood relationship in a different colour
+If this option is selected, the relationship arrows between a family record and children will use different colours depending on if the relationship is by birth, or a different type of relationship (e.g. adoption). If this is disabled, all relationship arrows use the above default colour.
+
+###### Related by birth
+If the above option is enabled, this sets the colour of arrows from a family record to a child that is related by birth.
+
+###### Related other than by birth
+If the above option is enabled, this sets the colour of arrows from a family record to a child that is not related by birth (e.g. foster or adopted).
+
+
 ## Output settings
 
 This lets you choose the output file. Previously there were more options, but with the addition of the browser preview it made sense to move them to the appearance section.
@@ -223,11 +253,16 @@ This lets you choose the output file. Previously there were more options, but wi
 
 The output type you want. This is ignored when rendering in the browser, it is only used when rendering on the server. Types other than DOT require GraphViz to be [installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz).
 
+### Auto-update
+If selected, the browser rendered diagram will automatically update when any option is changed. This will also hide the "Update" button.
+
 ## Submission buttons
 
 ### Update
 
-This button displays or updates the diagram in the browser. Note that you can click the X to close the side panel if it is in the way.
+This button displays or updates the diagram in the browser. If will not be shown if the "Auto-update" option is selected.
+
+Note that you can click the X to close the side panel if it is in the way.
 
 With the diagram in the browser, you can click and drag to move around, and scroll to zoom in and out.
 
