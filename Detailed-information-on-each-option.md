@@ -36,7 +36,7 @@ Include brothers and sisters of anyone in the tree.
 
 Include cousins, nieces, nephews, and their descendants when generating the tree. Requires "Siblings" to be selected.
 
-#### Spouses
+#### Partners (previously called Spouses)
 
 Include the husbands, wives, and partners of those in the tree even if they aren't blood-relatives. There is another option "Mark not blood-related people with different color" that allows these people to be marked in a different colour.
 
@@ -99,9 +99,45 @@ Whether to display the photo from the individual's page in the tree. This is onl
 
 For SVG (and by extension PDF) output, links can be included. This way you can click on the person in the diagram to be taken to their webtrees page.
 
+### Abbreviated names
+
+There are several options to shorten the names of individuals displayed:
+
+#### Full name
+
+The default option, this shows the primary name and any nick name. This option currently is the only one where the preferred name is underlined, and is the only one to show nick names (in "quotes").
+
+#### Given and surnames
+
+Like the full name, but without nick names.
+
+#### Given names
+
+Just the given names are displayed.
+
+#### First given names only
+
+Just the first word of the name in the given names field.
+
+#### Surnames
+
+Just the surnames are displayed.
+
+#### Initials only
+
+This displays initials only, for example "JFK".
+
+#### Given name initials and Surname
+
+This shows initials for the first and second given name, as well as the full surname. For example: "J.F. Kennedy"
+
+#### Don't show names
+
+No names are shown. If birth and death details are disabled then it is possible to show only photos or even just coloured boxes.
+
 ### Abbreviated place names
 
-There are several options to shorten place names (for place of birth, place of marriage, place of death) .
+There are several options to shorten place names (for place of birth, place of marriage, place of death).
 
 #### Full place name
 
