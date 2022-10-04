@@ -10,11 +10,11 @@ This section lets you choose what information you would like displayed in the ou
 
 This is our starting point. Choose a person to base the diagram around. You might choose yourself.
 
-Once you've chosen someone, click the arrow at the end of the below box in order to add the PID to the list. You can then choose more people to add as starting points (optional).
+You can choose as many starting individuals as you wish. A tree will be created for each starting individual based on the settings, then the trees are merged to create one tree for the diagram.
 
-Anyone in the person selection box and anyone in the PID list will be included when the diagram is created, however, only information in the PID list will be remembered the next time you load the page (and only after running the update or download).
+Click the X to remove a record from the list. If two or more records are listed, a "Clear all" option will appear to allow you to remove all records.
 
-When you next come to the page, the default individual or the last individual you were looking at in webtrees will be loaded to the selection box as a default action of webtrees, so be sure to double check you are only including individuals you are looking for.
+When you next come to the page, the default individual or the last individual you were looking at in webtrees will be loaded. If there was just one saved individual then it will be replaced with the individual provided by webtrees on coming to the page. If there were multiple in the list, then the individual provided by webtrees will be added to the list (if not already in it). So be sure to double check you are only including individuals you are looking for when first loading the page.
 
 ### Include ancestors
 
@@ -57,6 +57,10 @@ The number of generations of descendants to include. For example, if you chose y
 ### Advanced settings
 
 This section has some additional settings, and can be accessed by selecting the option to "Toggle advanced settings".
+
+#### XREFs of included individuals
+
+This is a list of XREFs that represents the records listed in the "Include anyone related to" section. You may edit this box and click the refresh button in order to load your list of XREFs into the selection list.
 
 #### Stop processing on
 
@@ -231,9 +235,9 @@ Show the full date of marriage.
 
 Whether to show the place of marriage in the output.
 
-#### Number of iterations
+#### Number of iterations (removed)
 
-This relates to GraphViz's attemps to minimise the number of crossings on the graph. See [the GraphViz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information.
+This option has been removed from the user interface of the module, but can be set in the config.php file. It relates to GraphViz's attempts to minimise the number of crossings on the graph. See [the GraphViz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information. Testing does not show a meaningful difference when used in GVExport, which is why this has been removed from the user interface. 
 
 #### DPI
 
