@@ -9,3 +9,21 @@ GVExport sets some initial settings for this. These settings are set in the java
 # Tom-select
 
 webtrees uses the tom-select library to display the dropdown menus. We can tap into the API to influence the dropdown used in GVExport. At the time of writing we just use this for clearing the box, [details of which can be found here](https://tom-select.js.org/docs/api/#clearoptions).
+
+# Adding an option
+
+GVExport has a few places where options sit. This section is a reminder of the places that need to be updated when adding an option to the UI.
+
+## The UI itself
+Update page.html with your new option.
+
+## config.php
+Add a default value in the $GVE_CONFIG array.
+
+## module.php
+In the createGraphVizDump function, catch the submitted value of your variable and set a value in the dot class for this.
+
+In the getChartAction function, set a default starting value.
+
+## functions_dot.php
+Add a default value in the dot class (__construct)
