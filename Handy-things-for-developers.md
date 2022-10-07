@@ -21,7 +21,7 @@ Update page.html with your new option.
 Add a default value in the $GVE_CONFIG array.
 
 ## module.php
-In the createGraphVizDump function, catch the submitted value of your variable and set a value in the dot class for this.
+In the createGraphVizDump function, retrieve the submitted value of your variable and set a value in the dot class for this.
 
 In the getChartAction function, set a default starting value.
 
