@@ -23,7 +23,8 @@ Add a default value in the $GVE_CONFIG array.
 ## module.php
 In the createGraphVizDump function, retrieve the submitted value of your variable and set a value in the dot class for this.
 
-In the getChartAction function, set a default starting value.
+## functionsAdmin.php
+In the getAdminSettings function, set a default starting value.
 
 ## functions_dot.php
 Add a default value in the dot class (__construct)
