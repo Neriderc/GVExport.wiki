@@ -28,3 +28,6 @@ In the getAdminSettings function, set a default starting value.
 
 ## functions_dot.php
 Add a default value in the dot class (__construct)
+
+## settings.phtml
+Add the new option to the admin page to allow admin to set a default value
