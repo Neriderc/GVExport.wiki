@@ -287,11 +287,14 @@ If the above option is enabled, this sets the colour of arrows from a family rec
 
 ## Output settings
 
-This lets you choose the output file. Previously there were more options, but with the addition of the browser preview it made sense to move them to the appearance section.
+This section has options related to the output diagram (other than appearance).
 
 ### Output file type
 
-The output type you want. This is ignored when rendering in the browser, it is only used when rendering on the server. Types other than DOT require GraphViz to be [installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz).
+The output type you want. This is ignored when rendering in the browser, it is only used when you download a file. 
+File types SVG, PNG, JPEG, and PDF can downloaded, in addition to the GraphViz DOT format.
+
+You should consider [installing GraphViz on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz). See that page for some benefits of installation (requires access to install software on the server).
 
 ### Auto-update
 If selected, the browser rendered diagram will automatically update when any option is changed. This will also hide the "Update" button.
