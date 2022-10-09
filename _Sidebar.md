@@ -15,13 +15,12 @@
 * ### [How to use GVExport](https://github.com/Neriderc/GVExport/wiki/How-to-use-GVExport)
 * ### [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option)
 
+
 ***
 
-## Troubleshooting
-
+## Administration
+* ### [Control Panel settings](https://github.com/Neriderc/GVExport/wiki/Control-Panel-settings)
 * ### [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting)
-
-***
 
 ## Development
 
