@@ -9,7 +9,7 @@ GVExport has many configurable options. You can include birth or death dates and
 Getting started
 ---------------
 
-Before you start, install GVExport into your webtrees website.
+Before you start, [install GVExport](https://github.com/Neriderc/GVExport/wiki/Installing-the-module) into your webtrees website.
 
 If you've installed it already, see [How to use GVExport](https://github.com/Neriderc/GVExport/wiki/How-to-use-GVExport).
 
