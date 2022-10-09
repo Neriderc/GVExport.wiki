@@ -10,6 +10,9 @@ GVExport sets some initial settings for this. These settings are set in the java
 
 webtrees uses the tom-select library to display the dropdown menus. We can tap into the API to influence the dropdown used in GVExport. At the time of writing we just use this for clearing the box, [details of which can be found here](https://tom-select.js.org/docs/api/#clearoptions).
 
+# jsPDF
+
+GVExport uses [jsPDF](https://github.com/parallax/jsPDF) for the client-side PDF output. [Documentation is available here](https://raw.githack.com/MrRio/jsPDF/master/docs/index.html).
 # Adding an option
 
 GVExport has a few places where options sit. This section is a reminder of the places that need to be updated when adding an option to the UI.
