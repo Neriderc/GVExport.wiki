@@ -11,6 +11,5 @@ Index
 - [Installation of GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz)
 - [How to use GVExport](https://github.com/Neriderc/GVExport/wiki/How-to-use-GVExport)
 - [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option)
+- [Control Panel Settings](https://github.com/Neriderc/GVExport/wiki/Control-Panel-settings)
 - [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting)
-- [Testing](https://github.com/Neriderc/GVExport/wiki/Testing)
-- [Test data](https://github.com/Neriderc/GVExport/wiki/Test-data)
