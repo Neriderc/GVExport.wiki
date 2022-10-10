@@ -14,6 +14,8 @@ You can choose as many starting individuals as you wish. A tree will be created 
 
 Click the X to remove a record from the list. If two or more records are listed, a "Clear all" option will appear to allow you to remove all records.
 
+You can also click on an individual in this list to have the diagram in the browser scroll to that person.
+
 When you next come to the page, the default individual or the last individual you were looking at in webtrees will be loaded. If there was just one saved individual then it will be replaced with the individual provided by webtrees on coming to the page. If there were multiple in the list, then the individual provided by webtrees will be added to the list (if not already in it). So be sure to double check you are only including individuals you are looking for when first loading the page.
 
 ### Include ancestors
