@@ -4,6 +4,8 @@ GVExport has had a turbulent history, being created for PHPGedView, then adapted
 
 If you have learnt something not listed in this wiki, please update it!
 
+A German wiki is available [here](https://wiki.genealogy.net/Webtrees_Handbuch/Anleitung_für_Webmaster/Erweiterungsmodule/GVExport).
+
 Index
 -----
 - [About GVExport](https://github.com/Neriderc/GVExport/wiki/About-GVExport)
