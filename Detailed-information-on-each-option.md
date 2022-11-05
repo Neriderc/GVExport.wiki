@@ -97,59 +97,63 @@ The options here are:
 * Decorated - A more refined box, which also allows photos to be included.
 * Combined - Each couple is one box instead of one per person. Also allows photos.
 
-### Add photos
+### Advanced settings
+
+This section has some additional settings, and can be accessed by selecting the option to "Toggle advanced settings".
+
+#### Add photos
 
 Whether to display the photo from the individual's page in the tree. This is only supported for Decorated and Combined diagram types.
 
-### Add URL to individuals and families
+#### Add URL to individuals and families
 
 For SVG (and by extension PDF) output, links can be included. This way you can click on the person in the diagram to be taken to their webtrees page.
 
-### Abbreviated names
+#### Abbreviated names
 
 There are several options to shorten the names of individuals displayed:
 
-#### Full name
+##### Full name
 
 The default option, this shows the primary name and any nick name. This option currently is the only one where the preferred name is underlined, and is the only one to show nick names (in "quotes").
 
-#### Given and surnames
+##### Given and surnames
 
 Like the full name, but without nick names.
 
-#### Given names
+##### Given names
 
 Just the given names are displayed.
 
-#### First given names only
+##### First given names only
 
 Just the first word of the name in the given names field.
 
-#### Surnames
+##### Surnames
 
 Just the surnames are displayed.
 
-#### Initials only
+##### Initials only
 
 This displays initials only, for example "JFK".
 
-#### Given name initials and Surname
+##### Given name initials and Surname
 
 This shows initials for the first and second given name, as well as the full surname. For example: "J.F. Kennedy"
 
-#### Don't show names
+##### Don't show names
 
 No names are shown. If birth and death details are disabled then it is possible to show only photos or even just coloured boxes.
 
-### Abbreviated place names
+#### Abbreviated place names
 
 There are several options to shorten place names (for place of birth, place of marriage, place of death).
 
-#### Full place name
+##### Full place name
 
 The place name is printed in full.
 
-#### City and Country
+##### City and Country
 
 The first and last section of the place name is used, using commas to split the sections. For example:
 `London, England, United Kingdom`
@@ -157,7 +161,7 @@ The first and last section of the place name is used, using commas to split the 
 Would be shortened to:
 `London, United Kingdom`
 
-#### City and 2 Letter ISO Country Code
+##### City and 2 Letter ISO Country Code
 
 The first and last section of the place name is used, using commas to split the sections. The country is then converted to the ISO3166-1-Alpha-2 country code. The CLDR display name is used for matching. The data comes from https://www.datahub.io/core/country-codes but has been modified as for example the original CLDR name for the United Kingdom is "UK", and the original CLDR name for the United States is "US". Matching against these countries for the purposes of abbreviation is therefore pointless. So changes have been made to make this work better. Please [open an issue](https://github.com/Neriderc/GVExport/issues/new/choose) if you find a country is not abbreviating correctly.
 
@@ -167,7 +171,7 @@ For example:
 Would be shortened to:
 `Calgary, CA`
 
-#### City and 3 Letter ISO Country Code
+##### City and 3 Letter ISO Country Code
 
 The first and last section of the place name is used, using commas to split the sections. The country is then converted to the ISO3166-1-Alpha-3 country code. The CLDR display name is used for matching. The data comes from https://www.datahub.io/core/country-codes but has been modified as for example the original CLDR name for the United Kingdom is "UK", and the original CLDR name for the United States is "US". Matching against these countries for the purposes of abbreviation is therefore pointless. So changes have been made to make this work better. Please [open an issue](https://github.com/Neriderc/GVExport/issues/new/choose) if you find a country is not abbreviating correctly.
 
@@ -176,10 +180,6 @@ As an example:
 
 Would be shortened to:
 `Calgary, CAN`
-
-### Advanced settings
-
-This section has some additional settings, and can be accessed by selecting the option to "Toggle advanced settings".
 
 #### Show Individual ID
 
