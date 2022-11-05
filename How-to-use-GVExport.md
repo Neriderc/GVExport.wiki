@@ -7,11 +7,11 @@ Generate basic output
 
 Let's generate a basic family tree output. You want to include yourself, as well as your grandparents, parents, your children, and any other blood relatives in these generations. You also want to include spouses of anyone in the tree.
 
-The first option is "Include anyone related to", select yourself in this box. GVExport allows you to select multiple starting people by clicking the arrow on the next line to add the individual PID to the box, then you can search for another person and add them. For now, we will stick with just yourself as the starting person. Note that the selected person will be included even if their XREF is not listed in the box below.
+The first option is "Include anyone related to", select yourself in this box. GVExport allows you to select multiple starting people but for now, we will stick with just yourself as the starting person.
 
 Select "Include Ancestors" and enter 2 in this field. You want to go to your grandparents' generation, which is 2 generations of ancestors.
 
-Select "Siblings", "Cousins", and "Spouses" from the "Include" option.
+Select "Siblings", "Cousins", and "Partners" from the "Include" option.
 
 Select to include Descendants and enter 1 in this field. One generation of descendants will include your children, but not your grandchildren.
 
