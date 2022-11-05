@@ -263,6 +263,14 @@ This section lets you configure the typeface and colour of text.
 ##### Typeface
 This list lets you pick from a number of known [websafe](https://www.w3schools.com/cssref/css_websafe_fonts.asp) font typefaces. They must be installed on the system or a fallback typeface will be used. These options are known to be installed on almost all systems and that is why they have been chosen.
 
+##### Font size for names
+
+Set the font point size for the names of individuals. In Simple mode this is ignored as all text uses the details font size.
+
+##### Font size for details
+
+This changes the font point size for all text except for names. For example, the date and place of marriage, and the date and place of birth and death. In simple mode this is also used for the font size of names.
+
 ##### Font colour for names
 This changes the colour of the font for names. In the simple mode, this sets the font for all text in an individual record's box. Note that the colour picker is provided by your browser, and is handled differently depending on which browser you are using.
 
