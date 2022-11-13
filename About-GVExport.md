@@ -1,6 +1,6 @@
 GVExport is a module for [webtrees](https://github.com/fisharebest/webtrees) that displays your family tree in a handy scrollable window, you can click on a person or family to go to that page in webtrees. Most genealogy software can generate a tree of ancestors, or descendants. GVExport can generate a printable tree of *everyone* related to a starting person. Or persons, as you can add multiple individuals to be included, and display all their relatives.
 
-You can generate a download of the tree in JPEG, PNG, SVG, PDF, or the GraphViz file format DOT. 
+You can generate a download of the tree in JPEG, PNG, SVG, PDF, or the Graphviz file format DOT. 
 
 If you have access to install software on the server, you should consider [installing GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) for more reliable file exports.
 
