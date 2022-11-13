@@ -7,7 +7,7 @@
 ## Installing
 
 * ### [Installing the module](https://github.com/Neriderc/GVExport/wiki/Installing-the-module)
-* ### [Installation of GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz)
+* ### [Installation of Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz)
 
 ***
 
