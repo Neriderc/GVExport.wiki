@@ -10,7 +10,7 @@ Index
 -----
 - [About GVExport](https://github.com/Neriderc/GVExport/wiki/About-GVExport)
 - [Installing the module](https://github.com/Neriderc/GVExport/wiki/Installing-the-module)
-- [Installation of GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz)
+- [Installation of Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz)
 - [How to use GVExport](https://github.com/Neriderc/GVExport/wiki/How-to-use-GVExport)
 - [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option)
 - [Control Panel Settings](https://github.com/Neriderc/GVExport/wiki/Control-Panel-settings)
