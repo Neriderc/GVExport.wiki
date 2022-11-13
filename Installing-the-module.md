@@ -3,7 +3,7 @@ Unzip the file, copy the GVExport folder into the modules_v4 directory of webtre
 
 Modules are generally automatically enabled, but if not, in Webtrees go to My Pages -> Control Panel, in the Modules section go to Genealogy -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
-You can then access GVExport from the Charts menu in webtrees. Don't forget to [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
+You can then access GVExport from the Charts menu in webtrees. Don't forget to [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) to enable server-side rendering and add more possible file outputs.
 
 For more specific instructions, read on.
 
@@ -40,7 +40,7 @@ The module may have been enabled by default, but if not, in webtrees, go to My P
 
 You can then access GVExport from the Charts menu in webtrees.
 
-Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
+Don't forget to [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) to enable server-side rendering and add more possible file outputs.
 
 Install from master branch through command line
 -----------------------------------------------
@@ -61,7 +61,7 @@ The module may have been enabled by default, but if not, in webtrees, go to My P
 
 You can then access GVExport from the Charts menu in webtrees.
 
-Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
+Don't forget to [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) to enable server-side rendering and add more possible file outputs.
 
 Install in docker-compose
 -------------------------
@@ -75,4 +75,4 @@ volumes:
 Then add the modules_v4 on your host and follow the above instructions. You'll need to refresh your container, i.e.:
 `docker-compose down && docker-compose up -d`
 
-Don't forget to [install GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) to enable server-side rendering and add more possible file outputs.
+Don't forget to [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) to enable server-side rendering and add more possible file outputs.
