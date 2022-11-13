@@ -9,7 +9,7 @@ If you're using an older version of webtrees 2.1, see the [releases page](https:
 If you're using webtrees 2.0, see [this repository](https://github.com/tillsc/GVExport) from the previous maintainer, though note that recent features are not included.
 
 ## Error about memory when generating browser preview
-This error can be caused by attempting to show too many records in the browser output. Typically if you have GraphViz installed on the server, you can download another format (e.g. JPG) and it should work. If you don't have GraphViz installed on the server, you could reduce the number of records being displayed (e.g. by reducing the number of generations included), or you could download the DOT file and use software to do the generation as per [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222).
+This error can be caused by attempting to show too many records in the browser output. Typically if you have Graphviz installed on the server, you can download another format (e.g. JPG) and it should work. If you don't have Graphviz installed on the server, you could reduce the number of records being displayed (e.g. by reducing the number of generations included), or you could download the DOT file and use software to do the generation as per [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222).
 
 Choosing not to include URLs or photos can also help in some cases.
 
@@ -43,4 +43,4 @@ If you get this error message while exporting an image from GVExport, this is be
 - Export as SVG - this does not require using the browser canvas, though support for showing SVG images can be poor outside of browsers and dedicated software. Modern browsers can show SVG well so this can still be a viable format.
 - Reduce the DPI (in the advanced options of the Appearance section) - this is the resolution of the image. By reducing the DPI the image size is reduced, but reducing too far can make it difficult to read text and photos can be blurry.
 - Reduce the number of records - If you family tree is particularly big, try reducing the number of generations included. In particular, the "anyone" option can cause a large number of non-relatives to be included, so disabling this may help.
-- Install GraphViz on the server - if your server supports it and you have access to install software, [installing GraphViz](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz) means the image can be generated on the server, getting around the browser limitation.
+- Install Graphviz on the server - if your server supports it and you have access to install software, [installing Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) means the image can be generated on the server, getting around the browser limitation.
