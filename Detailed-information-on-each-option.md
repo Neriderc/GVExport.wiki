@@ -239,7 +239,7 @@ Whether to show the place of marriage in the output.
 
 #### Number of iterations (removed)
 
-This option has been removed from the user interface of the module, but can be set in the config.php file. It relates to GraphViz's attempts to minimise the number of crossings on the graph. See [the GraphViz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information. Testing does not show a meaningful difference when used in GVExport, which is why this has been removed from the user interface. 
+This option has been removed from the user interface of the module, but can be set in the config.php file. It relates to Graphviz's attempts to minimise the number of crossings on the graph. See [the Graphviz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information. Testing does not show a meaningful difference when used in GVExport, which is why this has been removed from the user interface. 
 
 #### DPI
 
@@ -302,9 +302,9 @@ This section has options related to the output diagram (other than appearance).
 ### Output file type
 
 The output type you want. This is ignored when rendering in the browser, it is only used when you download a file. 
-File types SVG, PNG, JPEG, and PDF can downloaded, in addition to the GraphViz DOT format.
+File types SVG, PNG, JPEG, and PDF can downloaded, in addition to the Graphviz DOT format.
 
-You should consider [installing GraphViz on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz). See that page for some benefits of installation (requires access to install software on the server).
+You should consider [installing Graphviz on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz). See that page for some benefits of installation (requires access to install software on the server).
 
 ### Auto-update
 If selected, the browser rendered diagram will automatically update when any option is changed. This will also hide the "Update" button.
@@ -321,9 +321,9 @@ With the diagram in the browser, you can click and drag to move around, and scro
 
 ### Download
 
-This button will download a file in the format chosen in the "Output file type" setting. If you have [GraphViz installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-GraphViz), many options are available. If GraphViz is not installed, version 2.1.9 and later allow you to download SVG, PNG, and JPEG in addition to the GraphViz DOT format. 
+This button will download a file in the format chosen in the "Output file type" setting. If you have [Graphviz installed on the server](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz), many options are available. If Graphviz is not installed, version 2.1.9 and later allow you to download SVG, PNG, and JPEG in addition to the Graphviz DOT format. 
 
-If you don't have access to install GraphViz on your server, see [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222) that describes using the DOT file along with some Windows software to create output files.
+If you don't have access to install Graphviz on your server, see [this post](https://www.webtrees.net/index.php/en/forum/4-customising/35801-display-complex-all-in-on-tree-with-gvexport?start=20#93222) that describes using the DOT file along with some Windows software to create output files.
 
 ### Reset
 
