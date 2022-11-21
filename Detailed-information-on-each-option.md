@@ -1,4 +1,4 @@
-This page lists detailed information on the options available in GVExport.
+This page lists detailed information on the options available in GVExport. Some of the content in this page is now available directly in GVExport, buy clicking the ℹ️ style buttons. Current these are only available next to the "beginner" friendly options. This will be expanded to the advanced options in due course.
 
 NOTE: This wiki may (or may not) reflect recent changes. Some functionality described might not yet be released, and some new functionality might not yet be described here.
 
@@ -66,7 +66,9 @@ This is a list of XREFs that represents the records listed in the "Include anyon
 
 #### Stop processing on
 
-If the module reaches this person, don't grow the tree from here. For example, if you chose yourself as the starting point, you might want to include all of your blood relatives except your mother's side of the family. Add your mother as a person to "Stop processing on". The tree will still include your mother, but it won't include her parents, siblings, etc.
+If the module reaches one of these people, don't grow the tree from here. For example, if you chose yourself as the starting point, you might want to include all of your blood relatives except your mother's side of the family. Add your mother as a person to "Stop processing on". The tree will still include your mother, but it won't include her parents, siblings, etc.
+
+Choose a person in the top box, and they will be added to the list. Their XREF will also be included in the bottom box (which can be edited directly if needed). 
 
 #### Mark not blood-related people with different color
 
