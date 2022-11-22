@@ -1,17 +1,12 @@
-This page will be updated with things we need to check before a release. We will add things to this list as they come up. I'm starting to put together automated testing, and will eventually publish the code and development environment setup steps.
+I'm starting to put together automated testing, and will eventually publish the code and development environment setup steps.
 
-Before a release, we should check the following things:
+The following things are covered by automated testing:
 
-- Browser update works after a reset of settings (reset admin settings and then reset in GVE) *
-- All diagram types (Simple, Decorated, Combined) generate output without errors \*
-- Downloads work with Graphviz and without \# 
-- Photos are displayed in diagram if enabled \*
-- Translations are working \*
-- Version updated in module.php
-- Updated changelog.txt
-- Check wiki is up to date
-- Publish release and then update latest-version.txt 
+- Browser update works after a reset of settings (reset admin settings and then reset in GVE)
+- All diagram types (Simple, Decorated, Combined) generate output without errors
+- Downloads work with Graphviz and without \* 
+- Photos are displayed in diagram if enabled
+- Translations are working
+- Download of PDF, SVG, PNG, JPG working
 
-\* Covered by automated testing
-
-\# Partially covered by automated testing 
+\* Currently tests run on dev environment which may or may not have GraphViz installed at any point in time.
