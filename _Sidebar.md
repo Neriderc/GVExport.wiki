@@ -27,3 +27,4 @@
 * ### [Testing](https://github.com/Neriderc/GVExport/wiki/Testing)
 * ### [Test data](https://github.com/Neriderc/GVExport/wiki/Test-data)
 * ### [Handy things](https://github.com/Neriderc/GVExport/wiki/Handy-things-for-developers)
+* ### [Publish a release](https://github.com/Neriderc/GVExport/wiki/Publish-a-release)
