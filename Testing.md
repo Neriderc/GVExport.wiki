@@ -10,3 +10,6 @@ The following things are covered by automated testing:
 - Download of PDF, SVG, PNG, JPG working
 
 \* Currently tests run on dev environment which may or may not have GraphViz installed at any point in time.
+
+These tests are not yet covered by automated testing, but should be added:
+- Test that items can be added to clippings cart and diagram will display these
