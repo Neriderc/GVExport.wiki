@@ -296,6 +296,13 @@ If the above option is enabled, this sets the colour of arrows from a family rec
 ###### Related other than by birth
 If the above option is enabled, this sets the colour of arrows from a family record to a child that is not related by birth (e.g. foster or adopted).
 
+#### Tile colours
+
+This section allows you to change the colours of the different parts of the tiles shown for each individual. Click the coloured box to change the colour. This uses your browser's colour picker, so will look different depending on what browser you are using.
+
+#### Other colours
+
+This section allows you to change colours associated with the diagram that are not part of the individual tile above. Click the coloured box to change the colour. This uses your browser's colour picker, so will look different depending on what browser you are using.
 
 ## Output settings
 
@@ -330,3 +337,7 @@ If you don't have access to install Graphviz on your server, see [this post](htt
 ### Reset
 
 Clicking this with change all settings to their defaults and reload the page.
+
+### Help
+
+Clicking this will show some information about GVExport, finding help, and how to contribute. 
