@@ -1,4 +1,4 @@
-This page lists detailed information on the options available in GVExport. Some of the content in this page is now available directly in GVExport, buy clicking the ℹ️ style buttons. Current these are only available next to the "beginner" friendly options. This will be expanded to the advanced options in due course.
+This page lists detailed information on the options available in GVExport. Some of the content in this page is now available directly in GVExport, by clicking the ℹ️ style buttons. Current these are only available next to the "beginner" friendly options. This will be expanded to the advanced options in due course.
 
 NOTE: This wiki may (or may not) reflect recent changes. Some functionality described might not yet be released, and some new functionality might not yet be described here.
 
