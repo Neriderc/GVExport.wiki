@@ -24,6 +24,7 @@
 
 ## Development
 
+* ### [Development environment](https://github.com/Neriderc/GVExport/wiki/Development-environment)
 * ### [Testing](https://github.com/Neriderc/GVExport/wiki/Testing)
 * ### [Test data](https://github.com/Neriderc/GVExport/wiki/Test-data)
 * ### [Handy things](https://github.com/Neriderc/GVExport/wiki/Handy-things-for-developers)
