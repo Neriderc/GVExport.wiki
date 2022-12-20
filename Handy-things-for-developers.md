@@ -21,16 +21,10 @@ GVExport has a few places where options sit. This section is a reminder of the p
 Update page.html with your new option.
 
 ## config.php
-Add a default value in the $GVE_CONFIG array.
+Add a default value.
 
 ## module.php
 In the createGraphVizDump function, retrieve the submitted value of your variable and set a value in the dot class for this.
-
-## functionsAdmin.php
-In the getAdminSettings function, set a default starting value.
-
-## functions_dot.php
-Add a default value in the dot class (__construct)
 
 ## settings.phtml
 Add the new option to the admin page to allow admin to set a default value
