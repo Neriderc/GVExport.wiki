@@ -23,8 +23,8 @@ Update page.html with your new option.
 ## config.php
 Add a default value.
 
-## module.php
-In the createGraphVizDump function, retrieve the submitted value of your variable and set a value in the dot class for this.
+## FormSubmission.php
+In the 'load' function, retrieve the submitted value of your variable and set a value in the settings array for this.
 
 ## settings.phtml
 Add the new option to the admin page to allow admin to set a default value
