@@ -17,11 +17,13 @@ Select to include Descendants and enter 1 in this field. One generation of desce
 
 Let's leave the rest of the options as their default, and skip down to the "Output File Type". Choose "JPG".
 
-Let's preview the output first. Click "Update" to have the family tree generate on the page. You can drag it to move around if it doesn't all fit. You can click the X in the corner of the settings window to hide this box, then click the "Show Selection" button against the side to show the options again.
+You will have noticed that as you made changes, the diagram on the page has been updating. You can drag it to move around if it doesn't all fit. You can click the X in the corner of the settings window to hide this box, then click the "Show Selection" button against the side to show the options again.
 
 Once you're happy with the output, click "Download" to generate the JPG file.
 
 That's it! You've generated your first GVExport family tree. 
+
+GVExport isn't only useful for downloading diagrams. You can use it to track progress as you build your tree, and can click on an individual to open the webtrees page for that person.
 
 For more detail on specific options, see [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option).
 
