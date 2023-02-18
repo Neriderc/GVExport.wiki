@@ -3,13 +3,13 @@ Unzip the file, copy the GVExport folder into the modules_v4 directory of webtre
 
 Modules are generally automatically enabled, but if not, in Webtrees go to My Pages -> Control Panel, in the Modules section go to Genealogy -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
-You can then access GVExport from the Charts menu in webtrees. Don't forget to [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) to enable server-side rendering and add more possible file outputs.
+You can then access GVExport from the Charts menu in webtrees. If possible, [install Graphviz](https://github.com/Neriderc/GVExport/wiki/Installation-of-Graphviz) to enable server-side rendering which is more reliable and can handle larger diagrams.
 
 For more specific instructions, read on.
 
 If you haven't installed webtrees yet, see the [official install instructions](https://webtrees.net/install/).
 
-If it's not working, see [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting).
+If GVExport isn't working, see [Troubleshooting](https://github.com/Neriderc/GVExport/wiki/Troubleshooting).
 
 Standard install through command line
 ----------------
@@ -22,21 +22,21 @@ Go into the modules_v4 directory, creating it if it doesn't exist.
 
 Then download the file, e.g.:
 
-`wget https://github.com/Neriderc/GVExport/archive/refs/tags/v2.1.3.tar.gz`
+`wget https://github.com/Neriderc/GVExport/archive/refs/tags/v2.1.17.tar.gz`
 
 Then extract the file:
 
-`tar -xf v2.1.3.tar.gz`
+`tar -xf v2.1.17.tar.gz`
 
 Tidy up by deleting the compressed file:
 
-`rm v2.1.3.tar.gz`
+`rm v2.1.17.tar.gz`
 
-And rename the output folder, e.g.:
+And rename the output folder (important because webtrees ignores modules with a '.' in the name), e.g.:
 
-`mv GVExport-2.1.3 GVExport`
+`mv GVExport-2.1.17 GVExport
 
-The module may have been enabled by default, but if not, in webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
+The module should have been enabled by default, but if not, in webtrees, go to My Pages -> Control Panel, in the Modules section go to Geneology -> Charts, then check the Enable checkbox and click Save at the bottom of the page.
 
 You can then access GVExport from the Charts menu in webtrees.
 
