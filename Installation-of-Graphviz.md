@@ -4,8 +4,8 @@ However, you may still want to install Graphviz on the server. This has a few ad
 
 - You can generate on the server instead of the browser. This may be handy when the server is faster, or where you're using a browser that doesn't support the modern browser features needed to generate the output.
 - You can generate much larger trees. Generally you should be able to generate trees of 1,000 or more individuals, but if you want a really big tree you may hit a memory limit error. Installing Graphviz on the server can help with this error.
-- You can save much larger JPEG and PNG files. Browsers have a limit to the image size they can handle. GVExport will notify you if you hit this limit. Using GVExport on the server can get around this limit.
-- PDF files can have links and will scale better. If you don't have Graphviz installed, a PDF will just be a PNG image embedded in a PDF filem and so links won't be possible.
+- You can save much larger JPEG and PNG files. Browsers have a limit to the image size they can handle. GVExport will notify you if you hit this limit. Using Graphviz on the server can get around this limit.
+- PDF files can have links and will scale better. If you don't have Graphviz installed, a PDF will just be a PNG image embedded in a PDF file and so links won't be possible.
 - You can generate a couple more file types, GIF and PS
 
 Install Graphviz
