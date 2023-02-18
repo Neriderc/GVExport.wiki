@@ -27,4 +27,4 @@ GVExport isn't only useful for downloading diagrams. You can use it to track pro
 
 For more detail on specific options, see [Detailed information on each option](https://github.com/Neriderc/GVExport/wiki/Detailed-information-on-each-option).
 
-If you have ideas for features, [open an Issue](https://github.com/Neriderc/GVExport/issues).
+If you have ideas for features or find bugs, [open an Issue](https://github.com/Neriderc/GVExport/issues).
