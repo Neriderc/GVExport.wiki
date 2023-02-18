@@ -1,4 +1,4 @@
-The webtrees control panel allows you to set default values for the various GVExport options. Currently this is all that can be set, but in future other options from the config.php file may be moved there.
+The webtrees control panel allows you to set default values for the various GVExport options. In addition, you can set some settings that are not available in the normal user interface, and also have the option to enable debug mode, which helps developers solve issues.
 
 # Accessing control panel settings
 
@@ -12,7 +12,7 @@ Now look for the GVExport module in this list. Next to the name of the module sh
 
 Options are loaded in the following order: config.php -> control panel -> user's saved options in browser
 
-That is to say, the config.php file holds the default values. These can be overwritten by settings in the control panel, such that to a user the control panel settings appear to be the default. When a user makes changes using the UI in GVExport, these changes will be stored locally in the users browser and will always override the control panel and default settings.
+That is to say, the config.php file holds the default values. These can be overwritten by settings in the control panel, such that to a user the control panel settings appear to be the default. When a user makes changes using the UI in GVExport, these changes will be stored locally in the users browser and will always override the control panel and default settings. Updates to the default settings in the config.php or control panel page will not be reflected in the user settings until the user resets their settings.
 
 # Reset to default
 
