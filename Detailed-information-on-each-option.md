@@ -1,4 +1,4 @@
-This page lists detailed information on the options available in GVExport. Some of the content in this page is now available directly in GVExport, by clicking the ℹ️ style buttons. Current these are only available next to the "beginner" friendly options. This will be expanded to the advanced options in due course.
+This page lists detailed information on the options available in GVExport. Most of the content in this page is now available directly in GVExport, by clicking the ℹ️ style buttons.
 
 NOTE: This wiki may (or may not) reflect recent changes. Some functionality described might not yet be released, and some new functionality might not yet be described here.
 
@@ -81,6 +81,20 @@ Note that when this option is selected, and non-relatives are found in the selec
 This option is only available when the previous option is selected. When the option to display non-relatives in a different colour is selected, normally a scan is performed starting from the starting individuals and branching to all relatives regardless of display settings. This ensures that if a person is related via a link not displayed, they will still show as related.
 
 Enabling this option can greatly speed up the generation of the diagram on larger trees, but may reduce accuracy of the colouring of non-relatives.
+
+#### Treatment of source individuals
+
+When you open GVExport, webtrees provides the record of an individual to the chart. This setting dictates what GVExport should do with this individual.
+
+The options behave as follows:
+- Default - if there is only one record in the starting individuals list, it will be overwritten. Otherwise, the new individual will be added to the list.
+- Add to list - The individual is always added to the list of starting individuals.
+- Don't add to list - Ignore the individual.
+- Overwrite - Clear the list of starting individuals and only add the new individual to the list.
+
+##### ## Individual record
+
+The individual provided is decided by webtrees. If you select GVExport while on the page of an individual, this individual is provided to GVExport. When you come from another page, if the tree has a default individual this person is provided, otherwise the first individual in the tree is provided.
 
 ## Appearance
 
@@ -183,9 +197,9 @@ As an example:
 Would be shortened to:
 `Calgary, CAN`
 
-#### Show Individual ID
+#### Show Individual XREF
 
-Whether to include the webtrees Person ID in the output.
+Whether to include the webtrees Person XREF identifier in the output.
 
 #### Show Birth Date
 
@@ -219,9 +233,9 @@ Show the full date of death.
 
 Whether to show the place of death in the output.
 
-#### Show Family ID
+#### Show Family XREF
 
-Whether to include the webtrees Family ID in the output.
+Whether to include the webtrees Family XREF identifier in the output.
 
 #### Show Marriage Date
 
@@ -241,7 +255,7 @@ Whether to show the place of marriage in the output.
 
 #### Number of iterations (removed)
 
-This option has been removed from the user interface of the module, but can be set in the config.php file. It relates to Graphviz's attempts to minimise the number of crossings on the graph. See [the Graphviz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information. Testing does not show a meaningful difference when used in GVExport, which is why this has been removed from the user interface. 
+This option has been removed from the user interface of the module, but can be set in the config.php file or the control panel settings, where it is referred to as the MCLIMIT. It relates to Graphviz's attempts to minimise the number of crossings on the graph. See [the Graphviz documentation](https://graphviz.org/docs/attrs/mclimit/) for more information. Testing does not show a meaningful difference when used in GVExport (except with very large numbers, 1,000 or more, which can be very slow), which is why this has been removed from the user interface. 
 
 #### DPI
 
@@ -304,9 +318,9 @@ This section allows you to change the colours of the different parts of the tile
 
 This section allows you to change colours associated with the diagram that are not part of the individual tile above. Click the coloured box to change the colour. This uses your browser's colour picker, so will look different depending on what browser you are using.
 
-## Output settings
+## File settings
 
-This section has options related to the output diagram (other than appearance).
+This section has options related to the output diagram (other than appearance) and saving settings.
 
 ### Output file type
 
@@ -317,6 +331,41 @@ You should consider [installing Graphviz on the server](https://github.com/Nerid
 
 ### Auto-update
 If selected, the browser rendered diagram will automatically update when any option is changed. This will also hide the "Update" button.
+
+### Save settings
+
+Here you are able to save the chosen settings within GVExport. The settings are only accessible within the same user and tree. Click a settings record to load it.
+
+For example, you may have many diagrams you create from your tree. You may want to save the settings used for each diagram so that in future you can regenerate the diagram to include any new information.
+
+If you click the ellipsis on a record, you will see several options.
+
+- Delete - remove these settings
+- Download - download a file holding the settings, which can be loaded at a later date.
+- Copy link - if logged in, this allows you to share the settings with others by creating a URL to share with them, which is copied to the clipboard of your device.
+- Revoke link - if a sharing link has been created, this will show to allow you to revoke the link, so it can no longer be accessed.
+- Add to My favourites - If logged in, this will create a sharing link and add this to the webtrees favourites on your "My page" page.
+- Add to Tree favourites - If logged in as a tree manager, this will create a sharing link and add this to the webtrees favourites on the tree home page.
+
+When logged out, only the Delete and Download options will be available.
+
+The "Show saved diagrams panel" option adds a new section to the settings that makes the saved settings available as a dropdown list. You may wish to use webtree's ability for an administrator to "Masquerade as user" to set up some settings for another user, then enable this option, so they can easily choose different prepared diagrams without needed to delve into the advanced settings.
+
+### Settings file
+
+If you have saved settings to a file, using the menu on the above saved settings, you can load the settings from the file here.
+
+## Debug
+
+This section is only visible if enabled in the debug settings. It has some settings to help developers solve problems with the module.
+
+### Enable debug mode
+
+If enabled, information related to compiling the DOT file is output to a debug log, which can be accessed by clicking the button 'View debug log'.
+
+### Use Graphviz on server
+
+This option allows you to not use the server-side Graphviz even if it's installed on the server.
 
 ## Submission buttons
 
