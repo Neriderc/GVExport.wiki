@@ -6,6 +6,7 @@ To publish a release, we should do the following things:
 - Update changelog.txt with changes
 - Check wiki is up to date
 - [Create a draft release](https://github.com/Neriderc/GVExport/releases/new) with description of changes (based on changlog.txt) at top and automated release notes at bottom
+- Add zip file so downloads are tracked
 - Publish release
 - Update latest-version.txt
 - Close milestone that represents the release
