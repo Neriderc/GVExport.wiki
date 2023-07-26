@@ -1,5 +1,6 @@
 To publish a release, we should do the following things:
 
+- Check there are no "TODO"s in the code
 - Update all translations
 - Run Cypress tests and confirm there are no errors
 - Update version in module.php
