@@ -28,3 +28,9 @@ In the 'load' function, retrieve the submitted value of your variable and set a 
 
 ## settings.phtml
 Add the new option to the admin page to allow admin to set a default value
+
+# Laravel
+
+## Collections
+
+Information on handling collections is available [here](https://laravel.com/docs/10.x/collections#method-toarray).
