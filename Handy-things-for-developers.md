@@ -18,16 +18,16 @@ GVExport uses [jsPDF](https://github.com/parallax/jsPDF) for the client-side PDF
 GVExport has a few places where options sit. This section is a reminder of the places that need to be updated when adding an option to the UI.
 
 ## The UI itself
-Update page.html with your new option.
+Update the appropriate view with the new option. Remember the views are also loaded from the admin panel, so ensure it works in this context.
 
 ## config.php
-Add a default value.
+Add a default value - if it shouldn't be set by the admin, then add it in the Settings class constructor instead.
 
 ## FormSubmission.php
 In the 'load' function, retrieve the submitted value of your variable and set a value in the settings array for this.
 
-## settings.phtml
-Add the new option to the admin page to allow admin to set a default value
+## The place you want to use it
+Don't forget to add the actual functionality based on the value of the new setting
 
 # Laravel
 
