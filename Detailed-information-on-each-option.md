@@ -1,1 +1,3 @@
 This page used to detail information on the options available in GVExport. The content (and much more) is now available directly in GVExport, by clicking the ℹ️ style buttons or opening the help panel on the right.
+
+Information about administrator settings in the control panel is not currently in the built in help. Please see [Control Panel settings](https://github.com/Neriderc/GVExport/wiki/Control-Panel-settings).
