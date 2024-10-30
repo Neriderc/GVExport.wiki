@@ -30,6 +30,10 @@ This sets the name of the file for when users export the diagram to a file.
 
 ##  Graphviz MCLIMIT setting
 
+This sets the [Graphviz MCLIMIT setting](https://graphviz.org/docs/attrs/mclimit/). Setting this higher means the diagram will do a better job of laying out the records without too many connections crossing over each other, but this also increases the time and server load needed to generate a diagram. The default is 1, but you may want to increase it to see if it helps the quality of the diagram.
+
+Note that the browser rendering is created on the user's computer. The MCLIMIT should still be applied, but it will not affect server load. This is also true for downloading diagrams where Graphviz is not installed on the server.
+
 ##  Birthdate prefix
 
 This is shown on individual tiles ahead of the date and place of birth.
