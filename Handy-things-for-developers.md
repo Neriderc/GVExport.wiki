@@ -29,6 +29,15 @@ In the 'load' function, retrieve the submitted value of your variable and set a 
 ## The place you want to use it
 Don't forget to add the actual functionality based on the value of the new setting
 
+## Save and load lists
+You need to consider how the setting is saved and loaded. It may work out of the box, but it may not.
+
+See `shouldSaveSetting` in the `app/Settings.php` to exclude it if it's a setting that should not be saved, or only under certain conditions.
+
+See Form.settings.load in `resources/javascript/MainPage/Form.js` to customise how loading happens in JavaScript. This is used for the saved settings list, and for loading settings for logged out users.
+
+Always test saving the new setting in the saved settings list and loading it again. Watch for errors, you may need to add specific code to load your new setting.
+
 # Laravel
 
 ## Collections
